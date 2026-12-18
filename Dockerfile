@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/caddy:2.11.7@sha256:443cd9a7d6a8ca9db519903582810d2b633646f3a6a25029530d0a5c0135dcb5
+FROM registry.access.redhat.com/hi/caddy:2.11.9@sha256:d992d58d83bc6828aef7f261cab4c26d2217373c70c6312a58b6b56f0aafd1b6
 
 ENV CADDY_TLS_MODE="http_port 8000"
 
